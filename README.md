@@ -1,4 +1,4 @@
-# GlobalMarket Analytics & Search Engine 🚀
+# Amazon Analytics & Search Engine 🚀
 
 **Universidad Nacional Experimental de Guayana (UNEG)**
 **Departamento de Ciencia y Tecnología**
